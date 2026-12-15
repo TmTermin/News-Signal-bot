@@ -5,7 +5,8 @@
   "type": "commonjs",
   "scripts": {
     "monitor": "node scripts/monitor.js",
-    "followup": "node scripts/followup.js"
+    "followup": "node scripts/followup.js",
+    "test": "node --test"
   },
   "dependencies": {
     "dotenv": "^16.4.5",

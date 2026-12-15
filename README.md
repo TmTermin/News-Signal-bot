@@ -87,6 +87,15 @@ GitHub Actions will automatically run on the schedules in
 minutes respectively). To try it manually the first time:
 **Actions** tab → "Monitor Economic Calendar" → **Run workflow**.
 
+## Tests
+
+The signal logic in `lib/analysis.js` is covered by unit tests that need
+no API keys and no network:
+
+```bash
+npm test
+```
+
 ## Testing locally
 
 ```bash
